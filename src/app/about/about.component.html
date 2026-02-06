@@ -1,0 +1,93 @@
+<div class="aboutPage" [@explainerAnimRight]>
+    <div>
+        <section class="about">
+            <img class="image-project1 anime1" src="../assets/images/about/aboutme1.png" />
+
+            <div class="text-about anime1">
+                <div class="name-about">
+                    <h1>Phetsavanh</h1>
+                    <h5>/pet-sã-vãn/</h5>
+                </div>
+                <p>
+                    Bonjour ! Je m’appelle Phetsavanh.
+                </p>
+                <p>
+                    Développeuse web passionnée, spécialisée en développement front-end et back-end avec une solide expérience en Angular Fullstack et WordPress. Je réalise des applications web performantes et responsives avec une sensibilité UI/UX et design.
+                </p>
+                <p>
+                    Organisée, aimant les challenges et la résolution de problèmes, je porte une attention particulière aux détails.
+                </p>
+                <p>
+                    Curieuse des nouvelles technologies, je m'intéresse également à la psychologie pour mieux comprendre les réactions humaines et concevoir des expériences engageantes.
+                </p>
+                <p>
+                    J’apprécie les activités en plein air, la littérature, la philosophie japonaise "Ikigai" et je suis très attachée aux valeurs familiales.
+                </p>
+
+
+                <h4> Contact</h4>
+                <a href="mailto: pphouone@hotmail.fr" target="_blank">pphouone@hotmail.fr </a>
+                <h4> Lien</h4>
+                <p><a href="https://github.com/baypp07" target="_blank">Github </a></p>
+                <p><a href="../assets/cv/giusti-phetsavanh.pdf" target="_blank">Curriculum vitæ </a></p>
+            </div>
+        </section>
+
+        <section class="skills anime1">
+            <h1>Mes compétences Techniques</h1>
+            <div class="skill-content">
+                <div class="left-section">
+                   
+                    <h3>Mes compétences principales :</h3>
+                    <ul>
+                        <li><strong>Création d'applications web</strong> : Conception et développement de solutions sur mesure.</li>
+                        <li> <strong>Développement Front-end</strong> : Création d'interfaces dynamiques et interactives.</li>
+                        <li> <strong>Développement Back-end </strong>: Mise en place d’API, gestion des bases de données, sécurisation et optimisation des performances.</li>
+                        <li><strong>Animations personnalisées</strong> : Intégration d'animations interactives pour améliorer l'expérience utilisateur.</li>
+                        <li><strong>Interaction et mise en place d'interactions dynamiques</strong> : Ajout d'éléments interactifs pour rendre le site plus engageant.</li>
+                        <li>Emailing : Mise en place de stratégies d'emailing pour maintenir le contact avec les clients fidèles et favoriser l'engagement.</li>
+                    </ul>
+                    
+                    <h3>Mon expérience technique inclut :</h3>
+                    <ul>
+                        <li>Développement Full Stack avec Angular, Firebase Realtime Database, SQL et bien plus encore.</li>
+                        <li>Expertise WordPress : Création de sites vitrines et e-commerce, avec un design personnalisé et adapté à l’identité de la marque pour mieux cibler les clients.</li>
+                        
+                    </ul>
+
+
+                    <h3> Compétences de développeur </h3>
+                    <div class="skill-title">
+                        <ul *ngFor="let devskill of devskills" class="software">
+                            <li> <img class="icon-skill" src="{{devskill.image}}" /> </li>
+                            <li>
+                                <p>{{devskill.name}} </p>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <h3> Design Software </h3>
+                    <div class="skill-title">
+                        <ul *ngFor="let software of softwares" class="software">
+                            <li> <img class="icon-skill" src="{{software.image}}" /> </li>
+                            <li>
+                                <p>{{software.name}} </p>
+                            </li>
+                        </ul>
+                    </div>
+
+
+                </div>
+
+                <div class="right-section">
+                    <img class="skill-image-right" src="../assets/images/about/experience.png" />
+
+                    <h3> Compétences </h3>
+                    <p>
+                        Développement web et application Web/ Front-end / Back-end / UX/UI Design/ Management des projets /
+                    </p>
+                </div>
+            </div>
+        </section>
+    </div>
+</div>

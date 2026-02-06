@@ -1,0 +1,79 @@
+<section class="webdesign-section" [@explainerAnimLeft]>
+    <div class="anime1">
+        <!-- header -->
+        <h1>Refutge </h1>
+        <p>Site vitrine/ wordpress
+        </p>
+        <div class="logo-identity"><img class="identity" src="../assets/images/refutge/logo-refutge.png"/></div>
+    
+    
+    
+        <!--Objectif & challenges  -->
+        <div class="objectif-section">
+        <h1>Objectifs & Challenges</h1>
+            <p>
+                Une cave à bière offrant une expérience gustative hors du commun, née de la passion des maîtres brasseurs dans le quartier du Panier à Marseille. Une ambiance artisanale unique dans un lieu d’exception où les bières vieillissent en fût jusqu’à deux ans.
+
+Un concept qui invite à la dégustation et à la découverte d’une multitude de créations brassicoles, ainsi qu’une sélection de produits inspirants, allant du vin à une offre food variée.
+            </p>
+            <br>
+            <p>
+                Challenge et objectifs :
+
+                Créer un site vitrine qui présente l’ensemble de l’enseigne, ses produits et services, et qui permet également de réserver en ligne, ainsi que de consulter l’adresse, les contacts et les horaires d’ouverture.
+                
+                Étant donné que Refutge est créé par la brasserie La Minotte, le design du site doit être cohérent avec l’identité de la maison mère, tout en conservant une identité propre et distinctive.
+            </p>
+        </div>
+    
+        <!-- roles -->
+        <div class="roles-section">
+        <div *ngFor="let role of roles" class="roles">
+            <p class="namerole"> <i class="fa {{role.icon}}" aria-hidden="true" ></i> {{role.name}}</p>
+            <div class="text-skill">
+                <ul *ngFor="let item of role.skill; let i=index">
+                <li class="roleskill">{{ item[i] }}</li>
+                </ul>
+            </div>
+        </div>
+       </div>
+    
+        <!-- processus -->
+        <h1>Processus</h1>
+        <div class="processus">
+        <!-- <img class="processus" src="../assets/images/webdesign/processus.png" /> -->
+        </div>
+    
+    
+        <!-- idendités  -->
+        <!-- <div class="identity1">
+        /*<img class="identity" src="../assets/images/webdesign/identity.png" /> */
+        
+        </div> -->
+        <!-- résultatfinal -->
+    
+        <div>
+            <div class="titreidentityphoto">
+                <h3 class="id1">
+                    Écran sur les laptops et desktops
+                </h3>
+                <h3 class="id2">
+                    Écran sur les smartphones
+                </h3>
+            </div>
+              
+                <div *ngFor="let img of imagesProjets" class="image-container">
+                  <img class="identity" [src]="img">
+                </div>
+              
+            
+
+        </div>
+    
+        <!-- autre projets -->
+        <app-autreprojets></app-autreprojets>
+    </div>
+    </section>
+    
+    
+    

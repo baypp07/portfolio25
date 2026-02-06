@@ -1,0 +1,74 @@
+<section class="webdesign-section" [@explainerAnimLeft]>
+    <div class="anime1">
+        <!-- header -->
+        <h1>Bière Academy / Bar à bière</h1>
+        <p>E-commerce/ wordpress
+        </p>
+        <div class="logo-identity"><img class="identity" src="../assets/images/biereacademy/logo-biereac.png"/></div>
+    
+    
+    
+        <!--Objectif & challenges  -->
+        <div class="objectif-section">
+        <h1>Objectifs & Challenges</h1>
+            <p>
+                Un bar à bière à Marseille, un endroit sympa pour passer un bon moment à découvrir les bières artisanales avec des producteurs locaux et passionnés. C'est aussi une cave à bière, proposant des ateliers de brassage et de dégustation.
+            </p>
+
+            <br>
+            <p>
+                Objectifs et défis : Récupérer la base de données des clients et renouveler le design ainsi que l’identité de ce site e-commerce, conçu sur mesure. L'intégration d'un système de réservation pour les cours de brassage est également prévue, ainsi que la mise en place de modules de back-office afin que les futurs administrateurs puissent gérer le site facilement après sa livraison.
+            </p>
+        </div>
+    
+        <!-- roles -->
+        <div class="roles-section">
+        <div *ngFor="let role of roles" class="roles">
+            <p class="namerole"> <i class="fa {{role.icon}}" aria-hidden="true" ></i> {{role.name}}</p>
+            <div class="text-skill">
+                <ul *ngFor="let item of role.skill; let i=index">
+                <li class="roleskill">{{ item[i] }}</li>
+                </ul>
+            </div>
+        </div>
+       </div>
+    
+        <!-- processus -->
+        <h1>Processus</h1>
+        <div class="processus">
+        <!-- <img class="processus" src="../assets/images/webdesign/processus.png" /> -->
+        </div>
+    
+    
+        <!-- idendités  -->
+        <!-- <div class="identity1">
+        /*<img class="identity" src="../assets/images/webdesign/identity.png" /> */
+        
+        </div> -->
+        <!-- résultatfinal -->
+    
+        <div>
+            <div class="titreidentityphoto">
+                <h3 class="id1">
+                    Écran sur les laptops et desktops
+                </h3>
+                <h3 class="id2">
+                    Écran sur les smartphones
+                </h3>
+            </div>
+              
+                <div *ngFor="let img of imagesProjets" class="image-container">
+                  <img class="identity" [src]="img">
+                </div>
+              
+            
+
+        </div>
+    
+        <!-- autre projets -->
+        <app-autreprojets></app-autreprojets>
+    </div>
+    </section>
+    
+    
+    

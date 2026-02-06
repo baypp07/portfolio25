@@ -1,0 +1,73 @@
+<section class="webdesign-section" [@explainerAnimLeft]>
+    <div class="anime1">
+        <!-- header -->
+        <h1>La Minotte Bière artisale marseillaise</h1>
+        <p>E-commerce/ wordpress
+        </p>
+        <div class="logo-identity"><img class="identity" src="../assets/images/laminotte/logo-laminotte.png"/></div>
+    
+    
+    
+        <!--Objectif & challenges  -->
+        <div class="objectif-section">
+        <h1>Objectifs & Challenges</h1>
+            <p>
+                La Minotte, une société locale basée à Marseille, brasse une bière artisanale ancrée entre tradition et modernité. Créée en 2015, elle propose également des services de brassage à façon ou en marque blanche, consistant à mettre son savoir-faire à disposition. De plus, elle offre un service de location de tireuses pour différentes occasions.
+            </p>
+            <br>
+            <p>
+                L'ancien site e-commerce, créé en 2015, a été racheté par de nouveaux investisseurs souhaitant le renouveler avec un nouveau design et une nouvelle identité. Mon défi est de récupérer l’ancienne base de données clients et de migrer le serveur tout en le séparant de l’ancien hébergeur. La contrainte principale est le délai de création, afin de maintenir le trafic des clients fidèles.
+            </p>
+        </div>
+    
+        <!-- roles -->
+        <div class="roles-section">
+        <div *ngFor="let role of roles" class="roles">
+            <p class="namerole"> <i class="fa {{role.icon}}" aria-hidden="true" ></i> {{role.name}}</p>
+            <div class="text-skill">
+                <ul *ngFor="let item of role.skill; let i=index">
+                <li class="roleskill">{{ item[i] }}</li>
+                </ul>
+            </div>
+        </div>
+       </div>
+    
+        <!-- processus -->
+        <h1>Processus</h1>
+        <div class="processus">
+        <!-- <img class="processus" src="../assets/images/webdesign/processus.png" /> -->
+        </div>
+    
+    
+        <!-- idendités  -->
+        <!-- <div class="identity1">
+        /*<img class="identity" src="../assets/images/webdesign/identity.png" /> */
+        
+        </div> -->
+        <!-- résultatfinal -->
+    
+        <div>
+            <div class="titreidentityphoto">
+                <h3 class="id1">
+                    Écran sur les laptops et desktops
+                </h3>
+                <h3 class="id2">
+                    Écran sur les smartphones
+                </h3>
+            </div>
+              
+                <div *ngFor="let img of imagesProjets" class="image-container">
+                  <img class="identity" [src]="img">
+                </div>
+              
+            
+
+        </div>
+    
+        <!-- autre projets -->
+        <app-autreprojets></app-autreprojets>
+    </div>
+    </section>
+    
+    
+    

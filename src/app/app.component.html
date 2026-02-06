@@ -1,0 +1,30 @@
+
+<div class="fullpage" appTheme >
+  <header class="header" >
+    <app-navbar></app-navbar>
+  </header>  
+  <!-- content -->
+  <!-- <main [@routeAnimations]="prepareRoute(outlet)" > -->
+    <main >
+      <div class="toggle-mode">
+        <span>Light</span>
+          <label class="switch">
+            <input type="checkbox" (click)="toggle()" >
+            <span class="slider round"></span>
+          </label>
+        <span>Dark</span>
+      </div>
+
+        <router-outlet #outlet="outlet"></router-outlet>
+        <footer >
+          <p class="footer">
+          GIUSTI Phetsavanh | {{ currentYear }} © Tous droits réservés
+          </p>
+        </footer>
+    </main>
+
+  <app-scroll-top></app-scroll-top>
+
+</div>
+
+
